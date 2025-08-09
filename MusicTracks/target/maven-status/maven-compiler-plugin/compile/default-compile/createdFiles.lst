@@ -1,0 +1,5 @@
+com\musicTracks\controller\MusicTracksController.class
+com\musicTracks\service\MusicTrackService.class
+com\musicTracks\entity\MusicTracks.class
+com\musicTracks\MusicTracksApplication.class
+com\musicTracks\repository\MusicTrackRepository.class
